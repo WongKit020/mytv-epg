@@ -1,0 +1,44 @@
+name: update-epg
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'filter_epg.py'
+      - '.github/workflows/update.yml'
+  schedule:
+    # 世界节目单每天约 15:46 (CST) 更新；这里每天 16:45 (CST) 抓取过滤后发布
+    - cron: '45 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build filtered guide (remove glyphs unsupported by MiTV fonts)
+        run: python filter_epg.py --out dist/guide.xml.gz
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
