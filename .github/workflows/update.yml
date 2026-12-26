@@ -30,12 +30,14 @@ jobs:
         with:
           python-version: '3.11'
       - name: Build filtered guide (remove glyphs unsupported by MiTV fonts)
-        run: python filter_epg.py --out dist/guide.xml.gz
+        run: |
+          python filter_epg.py --out dist/guide.xml.gz
+          python filter_epg.py --whitelist channels.m3u --out dist/guide_wl.xml.gz
       - name: Upload to Tencent COS
         env:
           TENCENT_SECRETID: ${{ secrets.TENCENT_SECRETID }}
           TENCENT_SECRETKEY: ${{ secrets.TENCENT_SECRETKEY }}
-        run: python upload_cos.py dist/guide.xml.gz
+        run: python upload_cos.py dist/guide_wl.xml.gz
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -76,8 +76,21 @@ def main():
     ap.add_argument('--src', default=SRC)
     ap.add_argument('--out', default='dist/guide.xml.gz')
     ap.add_argument('--keep-past-hours', type=float, default=3.0)
+    ap.add_argument('--max-days', type=float, default=0.0, help='Drop programmes starting beyond N days from now (0 = unlimited)')
+    ap.add_argument('--whitelist', default='', help='M3U file: keep only programmes whose channel matches a tvg-id in it')
     ap.add_argument('--timeout', type=float, default=180.0)
     a = ap.parse_args()
+
+    allowed_channels = None
+    if a.whitelist:
+        ids = set()
+        with open(a.whitelist, encoding='utf-8') as f:
+            for line in f:
+                m = re.search(r'tvg-id="([^"]+)"', line)
+                if m:
+                    ids.add(m.group(1))
+        allowed_channels = ids
+        print('whitelist channels %d from %s' % (len(ids), a.whitelist), flush=True)
 
     t0 = time.time()
     req = urllib.request.Request(a.src, headers={'User-Agent': 'mytv-epg-filter/1.0'})
@@ -90,13 +103,18 @@ def main():
 
     now = dt.datetime.now(dt.timezone.utc)
     cutoff = now - dt.timedelta(hours=a.keep_past_hours)
+    horizon = now + dt.timedelta(days=a.max_days) if a.max_days > 0 else None
 
-    total = kept = dropped_script = dropped_old = 0
+    total = kept = dropped_script = dropped_old = dropped_future = dropped_channel = 0
     stripped_sym = 0
     for p in list(root):
         if p.tag != 'programme':
             continue
         total += 1
+        if allowed_channels is not None and p.get('channel') not in allowed_channels:
+            dropped_channel += 1
+            root.remove(p)
+            continue
         try:
             stop = parse_time(p.get('stop', ''))
         except Exception:
@@ -105,6 +123,15 @@ def main():
             dropped_old += 1
             root.remove(p)
             continue
+        if horizon is not None:
+            try:
+                start = parse_time(p.get('start', ''))
+            except Exception:
+                start = None
+            if start is not None and start > horizon:
+                dropped_future += 1
+                root.remove(p)
+                continue
         # 同一节目可能有多语种 title/desc/category 节点：删掉含不可显示字母的节点，保留可正常显示的
         bad = False
         for tag in ('title', 'sub-title'):
@@ -148,8 +175,8 @@ def main():
     with open(tmp, 'wb') as f:
         f.write(gz)
     os.replace(tmp, a.out)  # 原子替换，电视不会读到写了一半的文件
-    msg = 'total=%d kept=%d dropped_script=%d dropped_old=%d stripped_sym=%d -> %s (%d bytes gz) in %.1fs' % (
-        total, kept, dropped_script, dropped_old, stripped_sym, a.out, len(gz), time.time() - t0)
+    msg = 'total=%d kept=%d dropped_script=%d dropped_old=%d dropped_future=%d dropped_channel=%d stripped_sym=%d -> %s (%d bytes gz) in %.1fs' % (
+        total, kept, dropped_script, dropped_old, dropped_future, dropped_channel, stripped_sym, a.out, len(gz), time.time() - t0)
     print(msg, flush=True)
     try:
         with open(os.path.join(outdir, 'update.log'), 'a', encoding='utf-8') as lf:
