@@ -6,6 +6,7 @@ on:
     paths:
       - 'filter_epg.py'
       - 'upload_cos.py'
+      - 'cn_hkmo_tw.m3u'
       - '.github/workflows/update.yml'
   schedule:
     # 世界节目单每天约 15:46 (CST) 更新；这里每天 16:45 (CST) 抓取过滤后发布
@@ -38,6 +39,8 @@ jobs:
           TENCENT_SECRETID: ${{ secrets.TENCENT_SECRETID }}
           TENCENT_SECRETKEY: ${{ secrets.TENCENT_SECRETKEY }}
         run: python upload_cos.py dist/guide_wl.xml.gz
+      - name: Include subscription playlist (国内及港澳台)
+        run: cp cn_hkmo_tw.m3u dist/cn_hkmo_tw.m3u
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
