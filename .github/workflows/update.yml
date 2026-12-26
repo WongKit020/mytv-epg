@@ -5,6 +5,7 @@ on:
     branches: [ main ]
     paths:
       - 'filter_epg.py'
+      - 'upload_cos.py'
       - '.github/workflows/update.yml'
   schedule:
     # 世界节目单每天约 15:46 (CST) 更新；这里每天 16:45 (CST) 抓取过滤后发布
@@ -30,6 +31,11 @@ jobs:
           python-version: '3.11'
       - name: Build filtered guide (remove glyphs unsupported by MiTV fonts)
         run: python filter_epg.py --out dist/guide.xml.gz
+      - name: Upload to Tencent COS
+        env:
+          TENCENT_SECRETID: ${{ secrets.TENCENT_SECRETID }}
+          TENCENT_SECRETKEY: ${{ secrets.TENCENT_SECRETKEY }}
+        run: python upload_cos.py dist/guide.xml.gz
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
