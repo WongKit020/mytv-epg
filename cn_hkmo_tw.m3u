@@ -1,290 +1,290 @@
 #EXTM3U x-tvg-url="https://epg.zsdc.eu.org/t.xml.gz"
-#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1 综合" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv1.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv1?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-1 综合
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1 综合" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv1.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv1?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-1 综合
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv1
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2 财经" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv2.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv2?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-2 财经
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2 财经" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv2.png" group-title="商业" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv2?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-2 财经
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv2
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3 综艺" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv3.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv3?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-3 综艺
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3 综艺" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv3.png" group-title="娱乐" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv3?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-3 综艺
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv3
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4 中文国际" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv4.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv4?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-4 中文国际
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4 中文国际" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv4.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv4?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-4 中文国际
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv4
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5 体育" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv5.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv5?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-5 体育
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5 体育" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv5.png" group-title="体育" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv5?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-5 体育
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv5
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv5p.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv5p?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-5+ 体育赛事
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv5p.png" group-title="体育" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv5p?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-5+ 体育赛事
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv5p
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6 电影" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv6.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv6?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-6 电影
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6 电影" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv6.png" group-title="电影" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv6?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-6 电影
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv6
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7 国防军事" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv7.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv7?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-7 国防军事
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7 国防军事" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv7.png" group-title="教育" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv7?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-7 国防军事
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv7
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8 电视剧" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv8.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv8?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-8 电视剧
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8 电视剧" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv8.png" group-title="文化" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv8?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-8 电视剧
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv8
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9 纪录" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv9.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv9?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-9 纪录
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9 纪录" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv9.png" group-title="纪录片" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv9?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-9 纪录
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv9
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10 科教" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv10.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv10?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-10 科教
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10 科教" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv10.png" group-title="教育" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv10?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-10 科教
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv10
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11 戏曲" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv11.png" group-title="央视",CCTV-11 戏曲
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11 戏曲" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv11.png" group-title="音乐",CCTV-11 戏曲
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv11
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12 社会与法" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv12.png" group-title="央视",CCTV-12 社会与法
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12 社会与法" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv12.png" group-title="生活",CCTV-12 社会与法
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv12
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13 新闻" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv13.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv13?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-13 新闻
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13 新闻" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv13.png" group-title="新闻" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv13?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-13 新闻
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv13
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14 少儿" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv14.png" group-title="央视",CCTV-14 少儿
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14 少儿" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv14.png" group-title="少儿",CCTV-14 少儿
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv14
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15 音乐" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv15.png" group-title="央视",CCTV-15 音乐
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15 音乐" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv15.png" group-title="音乐",CCTV-15 音乐
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv15
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 奥林匹克" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv16.png" group-title="央视",CCTV-16 奥林匹克
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 奥林匹克" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv16.png" group-title="体育",CCTV-16 奥林匹克
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv16
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 4K" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv164k.png" group-title="央视",CCTV-16 4K
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 4K" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv164k.png" group-title="体育",CCTV-16 4K
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv164k
-#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17 农业农村" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv17.png" group-title="央视",CCTV-17 农业农村
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17 农业农村" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv17.png" group-title="户外",CCTV-17 农业农村
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv17
-#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV-4K 超高清" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv4k.png" group-title="央视",CCTV-4K 超高清
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV-4K 超高清" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv4k.png" group-title="综合",CCTV-4K 超高清
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv4k
-#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K 超高清" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv8k.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv8k?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-8K 超高清
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K 超高清" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cctv8k.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/cctv8k?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CCTV-8K 超高清
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cctv8k
-#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtn.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtn?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN
+#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtn.png" group-title="新闻" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtn?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cgtn
-#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN 法语" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtnfr.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtnfr?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN 法语
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN 法语" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtnfr.png" group-title="新闻" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtnfr?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN 法语
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cgtnfr
-#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN 俄语" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtnru.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtnru?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN 俄语
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN 俄语" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtnru.png" group-title="新闻" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtnru?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN 俄语
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cgtnru
-#EXTINF:-1 tvg-id="CGTN阿语" tvg-name="CGTN 阿拉伯语" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtnar.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtnar?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN 阿拉伯语
+#EXTINF:-1 tvg-id="CGTN阿语" tvg-name="CGTN 阿拉伯语" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtnar.png" group-title="新闻" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtnar?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN 阿拉伯语
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cgtnar
-#EXTINF:-1 tvg-id="CGTN西语" tvg-name="CGTN 西班牙语" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtnes.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtnes?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN 西班牙语
+#EXTINF:-1 tvg-id="CGTN西语" tvg-name="CGTN 西班牙语" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtnes.png" group-title="新闻" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtnes?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN 西班牙语
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cgtnes
-#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN 纪录" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtndoc.png" group-title="央视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtndoc?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN 纪录
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN 纪录" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cgtndoc.png" group-title="纪录片" catchup="default" catchup-source="http://127.0.0.1:8769/live/cgtndoc?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CGTN 纪录
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cgtndoc
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/bjws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/bjws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",北京卫视
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/bjws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/bjws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",北京卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/bjws
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/jsws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/jsws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",江苏卫视
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/jsws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/jsws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",江苏卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/jsws
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/dfws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/dfws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",东方卫视
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/dfws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/dfws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",东方卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/dfws
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/zjws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/zjws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",浙江卫视
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/zjws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/zjws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",浙江卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/zjws
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/hnws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/hnws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",湖南卫视
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/hnws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/hnws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",湖南卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/hnws
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/hbws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/hbws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",湖北卫视
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/hbws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/hbws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",湖北卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/hbws
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/gdws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/gdws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",广东卫视
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/gdws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/gdws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",广东卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/gdws
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/gxws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/gxws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",广西卫视
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/gxws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/gxws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",广西卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/gxws
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/hljws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/hljws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",黑龙江卫视
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/hljws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/hljws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",黑龙江卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/hljws
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/hainanws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/hainanws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",海南卫视
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/hainanws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/hainanws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",海南卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/hainanws
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cqws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cqws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",重庆卫视
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cqws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/cqws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",重庆卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cqws
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/szws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/szws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",深圳卫视
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/szws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/szws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",深圳卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/szws
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/scws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/scws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",四川卫视
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/scws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/scws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",四川卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/scws
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/henanws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/henanws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",河南卫视
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/henanws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/henanws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",河南卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/henanws
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/dnws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/dnws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",东南卫视
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/dnws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/dnws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",东南卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/dnws
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/gzws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/gzws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",贵州卫视
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/gzws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/gzws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",贵州卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/gzws
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/jxws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/jxws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",江西卫视
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/jxws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/jxws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",江西卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/jxws
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/lnws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/lnws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",辽宁卫视
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/lnws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/lnws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",辽宁卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/lnws
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/ahws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/ahws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/ahws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/ahws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",安徽卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/ahws
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/hebws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/hebws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",河北卫视
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/hebws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/hebws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",河北卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/hebws
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/sdws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/sdws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",山东卫视
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/sdws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/sdws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",山东卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/sdws
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/tjws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/tjws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",天津卫视
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/tjws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/tjws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",天津卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/tjws
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/jlws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/jlws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",吉林卫视
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/jlws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/jlws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",吉林卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/jlws
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/saxws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/saxws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",陕西卫视
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/saxws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/saxws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",陕西卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/saxws
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/nxws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/nxws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",宁夏卫视
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/nxws.png" group-title="娱乐" catchup="default" catchup-source="http://127.0.0.1:8769/live/nxws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",宁夏卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/nxws
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/nmgws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/nmgws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",内蒙古卫视
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/nmgws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/nmgws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",内蒙古卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/nmgws
-#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/ynws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/ynws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",云南卫视
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/ynws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/ynws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",云南卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/ynws
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/shanxiws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/shanxiws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",山西卫视
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/shanxiws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/shanxiws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",山西卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/shanxiws
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/gsws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/gsws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",甘肃卫视
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/gsws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/gsws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",甘肃卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/gsws
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/qhws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/qhws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",青海卫视
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/qhws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/qhws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",青海卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/qhws
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/xizangws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/xizangws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",西藏卫视
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/xizangws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/xizangws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",西藏卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/xizangws
-#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/xjws.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/xjws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",新疆卫视
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/xjws.png" group-title="综合" catchup="default" catchup-source="http://127.0.0.1:8769/live/xjws?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",新疆卫视
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/xjws
-#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV-1" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cetv1.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/cetv1?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CETV-1
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV-1" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/cetv1.png" group-title="教育" catchup="default" catchup-source="http://127.0.0.1:8769/live/cetv1?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",CETV-1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/cetv1
-#EXTINF:-1 tvg-id="国学" tvg-name="国学频道" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/guoxue.png" group-title="卫视" catchup="default" catchup-source="http://127.0.0.1:8769/live/guoxue?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",国学频道
+#EXTINF:-1 tvg-id="国学" tvg-name="国学频道" tvg-logo="https://raw.giteeusercontent.com/mytv-android/myTVlogo/raw/main/img/guoxue.png" group-title="文化" catchup="default" catchup-source="http://127.0.0.1:8769/live/guoxue?start=${(b)yyyyMMddHHmmss}&end=${(e)yyyyMMddHHmmss}",国学频道
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://127.0.0.1:8769/live/guoxue
-#EXTINF:-1 tvg-id="SipingTV.cn@SD" group-title="地方台",四平广播电视台
+#EXTINF:-1 tvg-id="SipingTV.cn@SD" group-title="综合",四平广播电视台
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
-#EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" group-title="地方台",宜昌三峡综合频道
+#EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" group-title="综合",宜昌三峡综合频道
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-#EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" tvg-logo="https://i.imgur.com/ff3KQXp.png" group-title="地方台",广州电视台
+#EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" tvg-logo="https://i.imgur.com/ff3KQXp.png" group-title="综合",广州电视台
 https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
-#EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/kangbatv.jpg" group-title="地方台",康巴卫视
+#EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/kangbatv.jpg" group-title="综合",康巴卫视
 http://110.185.237.164:8888/hls/30/index.m3u8
-#EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn@SD" group-title="地方台",延边汉语综合频道
+#EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn@SD" group-title="综合",延边汉语综合频道
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
-#EXTINF:-1 tvg-id="JiangsuPublicNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jsgg.jpg" group-title="地方台",江苏公共·新闻
+#EXTINF:-1 tvg-id="JiangsuPublicNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jsgg.jpg" group-title="综合",江苏公共·新闻
 https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
-#EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="地方台",湖南经视
+#EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="综合",湖南经视
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
-#EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" group-title="地方台",潮州公共
+#EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" group-title="综合",潮州公共
 http://113.64.146.48:1688/hls/4/index.m3u8
-#EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="地方台",白城新闻综合频道
+#EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="综合",白城新闻综合频道
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
-#EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/dgtv1.jpg" group-title="地方台",东莞广播电视台
+#EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/dgtv1.jpg" group-title="新闻",东莞广播电视台
 http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
-#EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn@SD" tvg-logo="https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662" group-title="地方台",兰州新闻综合频道
+#EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn@SD" tvg-logo="https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662" group-title="新闻",兰州新闻综合频道
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
-#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="地方台",哈尔滨新闻综合频道
+#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="新闻",哈尔滨新闻综合频道
 http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
-#EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" group-title="地方台",楚雄新闻频道
+#EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" group-title="新闻",楚雄新闻频道
 http://hwapi.yntv.net/ew265l/848y54.m3u8
-#EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg" group-title="地方台",荆门新闻综合频道
+#EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg" group-title="新闻",荆门新闻综合频道
 https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
-#EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg" group-title="地方台",赤峰新闻综合频道
+#EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg" group-title="新闻",赤峰新闻综合频道
 http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
-#EXTINF:-1 tvg-id="TonghuaTV.cn@SD" group-title="地方台",通化县广播电视台
+#EXTINF:-1 tvg-id="TonghuaTV.cn@SD" group-title="新闻",通化县广播电视台
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
-#EXTINF:-1 tvg-id="AndoTV.cn@SD" tvg-logo="https://i.imgur.com/EpTsFVu.png" group-title="地方台",安多卫视
+#EXTINF:-1 tvg-id="AndoTV.cn@SD" tvg-logo="https://i.imgur.com/EpTsFVu.png" group-title="宗教",安多卫视
 http://play.kankanlive.com/live/1711956137852982.m3u8
-#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn@SD" group-title="地方台",中央新影-中学生
+#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn@SD" group-title="电影",中央新影-中学生
 http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
-#EXTINF:-1 tvg-id="JilinMovieChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlyspd.jpg" group-title="地方台",吉林影视频道
+#EXTINF:-1 tvg-id="JilinMovieChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlyspd.jpg" group-title="电影",吉林影视频道
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
-#EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="地方台",哈尔滨影视频道
+#EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="电影",哈尔滨影视频道
 http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
-#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn@SD" group-title="地方台",BRTV 卡酷少儿
+#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn@SD" group-title="少儿",BRTV 卡酷少儿
 http://221.120.140.115:8000/play/a01f
-#EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="地方台",福建少儿频道
+#EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="少儿",福建少儿频道
 http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
-#EXTINF:-1 tvg-id="NeiMonggolTV2MongolianCultureChannel.cn@SD" group-title="地方台",Nei Monggol TV 2 Mongolian Culture Channel
+#EXTINF:-1 tvg-id="NeiMonggolTV2MongolianCultureChannel.cn@SD" group-title="文化",Nei Monggol TV 2 Mongolian Culture Channel
 http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
-#EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/lanzhou.jpg" group-title="地方台",兰州文旅频道
+#EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/lanzhou.jpg" group-title="文化",兰州文旅频道
 https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
-#EXTINF:-1 tvg-id="JilinRuralChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlxcpd.jpg" group-title="地方台",吉林乡村频道
+#EXTINF:-1 tvg-id="JilinRuralChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlxcpd.jpg" group-title="生活",吉林乡村频道
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
-#EXTINF:-1 tvg-id="JilinLifestyleChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlshpd.jpg" group-title="地方台",吉林生活频道
+#EXTINF:-1 tvg-id="JilinLifestyleChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlshpd.jpg" group-title="生活",吉林生活频道
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
-#EXTINF:-1 tvg-id="JilinCityChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jldspd.jpg" group-title="地方台",吉林都市频道
+#EXTINF:-1 tvg-id="JilinCityChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jldspd.jpg" group-title="生活",吉林都市频道
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
-#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" group-title="地方台",宜昌三峡旅游生活频道
+#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" group-title="旅游",宜昌三峡旅游生活频道
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
-#EXTINF:-1 tvg-id="XiamenStarTVChina.cn@SD" group-title="地方台",Xiamen Star TV China
+#EXTINF:-1 tvg-id="XiamenStarTVChina.cn@SD" group-title="综合",Xiamen Star TV China
 http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
-#EXTINF:-1 tvg-id="XinjiangTV2.cn@SD" group-title="地方台",Xinjiang TV 2
+#EXTINF:-1 tvg-id="XinjiangTV2.cn@SD" group-title="综合",Xinjiang TV 2
 https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0
-#EXTINF:-1 tvg-id="XinjiangTV3.cn@SD" group-title="地方台",Xinjiang TV 3
+#EXTINF:-1 tvg-id="XinjiangTV3.cn@SD" group-title="综合",Xinjiang TV 3
 https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8
-#EXTINF:-1 tvg-id="XinjiangTV5.cn@SD" group-title="地方台",Xinjiang TV 5
+#EXTINF:-1 tvg-id="XinjiangTV5.cn@SD" group-title="综合",Xinjiang TV 5
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="XinjiangTV8.cn@SD" group-title="地方台",Xinjiang TV 8
+#EXTINF:-1 tvg-id="XinjiangTV8.cn@SD" group-title="综合",Xinjiang TV 8
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
-#EXTINF:-1 tvg-id="XizangTVChinese.cn@SD" group-title="地方台",Xizang TV Chinese
+#EXTINF:-1 tvg-id="XizangTVChinese.cn@SD" group-title="综合",Xizang TV Chinese
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
-#EXTINF:-1 tvg-id="XizangTVTibetan.cn@SD" group-title="地方台",Xizang TV Tibetan
+#EXTINF:-1 tvg-id="XizangTVTibetan.cn@SD" group-title="综合",Xizang TV Tibetan
 https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
-#EXTINF:-1 tvg-id="NeiMonggolTV.cn@SD" group-title="地方台",内蒙古广播电视台
+#EXTINF:-1 tvg-id="NeiMonggolTV.cn@SD" group-title="综合",内蒙古广播电视台
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-#EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn@SD" group-title="地方台",浙江国际频道
+#EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn@SD" group-title="综合",浙江国际频道
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
-#EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="地方台",福建海峡卫视
+#EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="综合",福建海峡卫视
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
-#EXTINF:-1 tvg-id="CCTVPlus2.cn@SD" tvg-logo="https://i.imgur.com/qSg862A.png" group-title="央视国际",CCTV+ 2 [非全天]
+#EXTINF:-1 tvg-id="CCTVPlus2.cn@SD" tvg-logo="https://i.imgur.com/qSg862A.png" group-title="新闻",CCTV+ 2 [非全天]
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ChinaenVivo.cn@SD" tvg-logo="https://i.imgur.com/xN3thUv.png" group-title="央视国际",China en Vivo
+#EXTINF:-1 tvg-id="ChinaenVivo.cn@SD" tvg-logo="https://i.imgur.com/xN3thUv.png" group-title="文化",China en Vivo
 https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
-#EXTINF:-1 tvg-id="ChineMerveille.cn@SD" tvg-logo="https://i.imgur.com/FlbLRC4.png" group-title="央视国际",Chine Merveille
+#EXTINF:-1 tvg-id="ChineMerveille.cn@SD" tvg-logo="https://i.imgur.com/FlbLRC4.png" group-title="文化",Chine Merveille
 https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
-#EXTINF:-1 tvg-id="CloseUpChina.cn@SD" tvg-logo="https://i.imgur.com/Erol9gj.png" group-title="央视国际",Close-Up China
+#EXTINF:-1 tvg-id="CloseUpChina.cn@SD" tvg-logo="https://i.imgur.com/Erol9gj.png" group-title="文化",Close-Up China
 https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
-#EXTINF:-1 tvg-id="ChinaTravel.cn@SD" tvg-logo="https://i.imgur.com/vSgY3CD.png" group-title="央视国际",China Travel
+#EXTINF:-1 tvg-id="ChinaTravel.cn@SD" tvg-logo="https://i.imgur.com/vSgY3CD.png" group-title="纪录片",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveringChina.cn@SD" tvg-logo="https://i.imgur.com/wr2bLaA.png" group-title="央视国际",Discovering China
+#EXTINF:-1 tvg-id="DiscoveringChina.cn@SD" tvg-logo="https://i.imgur.com/wr2bLaA.png" group-title="纪录片",Discovering China
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
-#EXTINF:-1 tvg-id="RTHK31.hk" group-title="香港",港台电视31
+#EXTINF:-1 tvg-id="RTHK31.hk" group-title="综合",港台电视31
 https://cdn5.163189.xyz/live/rthk31/stream.m3u8
-#EXTINF:-1 tvg-id="RTHK32.hk" group-title="香港",港台电视32
+#EXTINF:-1 tvg-id="RTHK32.hk" group-title="综合",港台电视32
 https://cdn5.163189.xyz/live/rthk32/stream.m3u8
-#EXTINF:-1 tvg-id="PetClubTV.hk" group-title="香港",Pet Club TV
+#EXTINF:-1 tvg-id="PetClubTV.hk" group-title="娱乐",Pet Club TV
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TTVNews.tw" group-title="台湾",台视新闻
+#EXTINF:-1 tvg-id="TTVNews.tw" group-title="新闻",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-#EXTINF:-1 tvg-id="ETTodaySuper.tw" group-title="台湾",东森超视
+#EXTINF:-1 tvg-id="ETTodaySuper.tw" group-title="综合",东森超视
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-#EXTINF:-1 tvg-id="TVBSAsia.tw" group-title="台湾",TVBS 亚洲台
+#EXTINF:-1 tvg-id="TVBSAsia.tw" group-title="娱乐",TVBS 亚洲台
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="IndigenousTV.tw" group-title="台湾",台湾原民台
+#EXTINF:-1 tvg-id="IndigenousTV.tw" group-title="文化",台湾原民台
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-#EXTINF:-1 tvg-id="BLTV.tw" group-title="台湾",Beautiful Life TV
+#EXTINF:-1 tvg-id="BLTV.tw" group-title="宗教",Beautiful Life TV
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-#EXTINF:-1 tvg-id="WXTV.tw" group-title="台湾",WXTV
+#EXTINF:-1 tvg-id="WXTV.tw" group-title="宗教",WXTV
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
