@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="" tvg-name="AXR Hong Kong" tvg-logo="" group-title="新闻",AXR Hong Kong
 http://hongkongstream.axr.online/
 #EXTINF:-1 tvg-id="" tvg-name="Ai Radio TAIWAN 台灣AI電台" tvg-logo="" group-title="新闻",Ai Radio TAIWAN 台灣AI電台
-https://n10.rcs.revma.com/h4ta80hbqwuvv
+http://n10.rcs.revma.com/h4ta80hbqwuvv
 #EXTINF:-1 tvg-id="" tvg-name="BBC Radio 5 Live (128k)" tvg-logo="" group-title="新闻",BBC Radio 5 Live (128k)
 http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BBC World Service" tvg-logo="" group-title="新闻",BBC World Service
@@ -14,13 +14,13 @@ http://ngcdn002.cnr.cn/live/zgzs/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="NPR 24 Hour Program Stream" tvg-logo="" group-title="新闻",NPR 24 Hour Program Stream
 http://npr-ice.streamguys1.com/live.mp3
 #EXTINF:-1 tvg-id="" tvg-name="中廣新聞網" tvg-logo="" group-title="新闻",中廣新聞網
-https://n03.rcs.revma.com/78fm9wyy2tzuv
+http://n03.rcs.revma.com/78fm9wyy2tzuv
 #EXTINF:-1 tvg-id="" tvg-name="九八新聞台" tvg-logo="" group-title="新闻",九八新聞台
-https://n17a-eu.rcs.revma.com/pntx1639ntzuv
+http://n17a-eu.rcs.revma.com/pntx1639ntzuv
 #EXTINF:-1 tvg-id="" tvg-name="新闻听天下" tvg-logo="" group-title="新闻",新闻听天下
 https://rscdn.ajmide.com/r_3067/nglive_3067.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="香港新城电台知讯台" tvg-logo="" group-title="新闻",香港新城电台知讯台
-https://1603884249.rsc.cdn77.org/1603884249/index.m3u8
+http://1603884249.rsc.cdn77.org/1603884249/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="香港普通话台" tvg-logo="" group-title="新闻",香港普通话台
 https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="香港電台第一台" tvg-logo="" group-title="新闻",香港電台第一台
@@ -33,20 +33,14 @@ https://live.xmcdn.com/live/764/64.m3u8
 https://ngcdn001.cnr.cn/live/yyzs/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Capital FM London" tvg-logo="" group-title="音乐",Capital FM London
 http://media-ice.musicradio.com/CapitalMP3
-#EXTINF:-1 tvg-id="" tvg-name="Classic Vinyl HD" tvg-logo="" group-title="音乐",Classic Vinyl HD
-https://icecast.walmradio.com:8443/classic
-#EXTINF:-1 tvg-id="" tvg-name="Classic Vinyl HD Opus" tvg-logo="" group-title="音乐",Classic Vinyl HD Opus
-https://icecast.walmradio.com:8443/classic_opus
 #EXTINF:-1 tvg-id="" tvg-name="Classical 古典音樂台 FM 97.7" tvg-logo="" group-title="音乐",Classical 古典音樂台 FM 97.7
 http://59.120.88.155:8000/live.mp3
 #EXTINF:-1 tvg-id="" tvg-name="HIT FM台北之音" tvg-logo="" group-title="音乐",HIT FM台北之音
 https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fhitoradio-ott2b2.cdn.hinet.net%2Fott2b2-hitoradio%2Fn1077%2Fplaylist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Radio Paradise Main Mix (EU) 320k AAC" tvg-logo="" group-title="音乐",Radio Paradise Main Mix (EU) 320k AAC
 http://stream-uk1.radioparadise.com/aac-320
-#EXTINF:-1 tvg-id="" tvg-name="WALM 2 HD" tvg-logo="" group-title="音乐",WALM 2 HD
-https://icecast.walmradio.com:8443/walm2
 #EXTINF:-1 tvg-id="" tvg-name="中廣音樂網" tvg-logo="" group-title="音乐",中廣音樂網
-https://n03.rcs.revma.com/ndk05tyy2tzuv
+http://n03.rcs.revma.com/ndk05tyy2tzuv
 #EXTINF:-1 tvg-id="" tvg-name="怀旧音乐广播" tvg-logo="" group-title="音乐",怀旧音乐广播
 https://live.ximalaya.com/radio-first-page-app/live/2629/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BBC Radio 3 (128k)" tvg-logo="" group-title="综合",BBC Radio 3 (128k)
@@ -70,7 +64,7 @@ http://78.129.202.200:8040/;
 #EXTINF:-1 tvg-id="" tvg-name="Smooth Chill" tvg-logo="" group-title="综合",Smooth Chill
 https://media-ssl.musicradio.com/ChillMP3
 #EXTINF:-1 tvg-id="" tvg-name="中廣流行網" tvg-logo="" group-title="综合",中廣流行網
-https://n03.rcs.revma.com/aw9uqyxy2tzuv
+http://n03.rcs.revma.com/aw9uqyxy2tzuv
 #EXTINF:-1 tvg-id="" tvg-name="台北廣播電台" tvg-logo="" group-title="综合",台北廣播電台
 https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/fm/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="台海之聲" tvg-logo="" group-title="综合",台海之聲
@@ -84,6 +78,6 @@ http://sk.cri.cn/905.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="臺北電台AM" tvg-logo="" group-title="综合",臺北電台AM
 https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/am/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="香港新城电台采讯台" tvg-logo="" group-title="综合",香港新城电台采讯台
-https://1946218710.rsc.cdn77.org/1946218710/index.m3u8
+http://1946218710.rsc.cdn77.org/1946218710/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="香港電台第三台" tvg-logo="" group-title="综合",香港電台第三台
 https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/index_64_a.m3u8

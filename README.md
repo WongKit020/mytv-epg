@@ -21,7 +21,7 @@
 | `cn_hkmo_tw.m3u` | 国内及港澳台 | 115 | 央视/卫视/地方台/央视国际 + 港澳台；新增 CGNTV 中文台（中国台湾 · 宗教） |
 | `news_public.m3u` | 国际公营新闻 | 14 | 从全球标准版筛出的公营/主流国际新闻：BBC（北美/欧洲）、德国之声（英/俄/西/阿）、美国 ABC News Live 1/3/5、澳大利亚 ABC、CBC、半岛电视台英语、欧洲新闻台（意）、Current Time TV；全部实测可播 |
 | `themed.m3u` | 专题频道 | 76 | 从全球标准版派生：体育 20 / 电影 16 / 音乐 13 / 少儿 9 / 剧集 6 / 纪录片 6 / 动画 6，分类沿用官方类别规范 |
-| `radio.m3u` | 电台 | 44 | 实测可连接的纯音频流（MP3/AAC/HLS）：新闻 13 / 音乐 12 / 综合 19，覆盖港台/内地/英美；无 EPG |
+| `radio.m3u` | 电台 | 41 | 实测可连接的纯音频流（MP3/AAC/HLS）：新闻 13 / 音乐 9 / 综合 19，覆盖港台/内地/英美；无 EPG。全部为 http 或 Android 6 可信任的 https（Let's Encrypt 新根证书的流已换 http 或剔除） |
 
 地址前缀均为 `https://wongkit020.github.io/mytv-epg/`。在电视端：订阅源 → 添加订阅源 → 填对应 `.m3u` 地址。
 
@@ -30,6 +30,7 @@
 - 所有视频源统一保留 iptv-org 的 `tvg-id`（如 `BBCNews.uk` / `TTVNews.tw` / `CCTV1`），与本仓库过滤后的 `guide.xml.gz`（源自 world-epg，含中文频道）按同一 ID 对齐；`news_public.m3u`、`themed.m3u` 由全球标准版派生，ID 原样继承，无需额外映射。
 - 地区由 App 端按 `tvg-id` 国家码推导（ISO 3166-1 → 七大洲）或国内频道逐个登记（GB/T 2260），无需在 M3U 里重复写地区。
 - `radio.m3u` 为音频流，iptv-org / world-epg 没有对应节目单，App 内不显示 EPG 属正常。
+- 电视端多为 Android 6，系统只信任出厂根证书：新增 / 修改任何 https 流前先核对证书链（`openssl verify -CAfile tv_ca_bundle.pem`），不信任的优先找同台 http 流。
 
 ### 自建 / 局域网源
 
