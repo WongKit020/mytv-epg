@@ -38,6 +38,7 @@
 3. https 流按「电视 Android 6 系统根证书 + App 内置 Mozilla 公共根」双重校验证书链；
 4. 稳定性复测：全量检查中首次未通过的条目，低并发（8 线程）至少复测 3~6 轮；仅在多数轮次通过且中位首包/分片达标时保留，持续失效或明显慢的剔除（本轮复检剔除 37 条不稳定、持续失效条目，验收后另剔除 2 条持续失效条目）；原标准版中已审定译名的频道优先保留；
 5. 新补频道：CCTV+ 1、CCTV-4 中文国际（欧洲）、CGTN Global Biz、湖南政法频道、哈尔滨生活频道、QTV-2、QTV-5、NewsWorld（中国香港）；另有 5 个 CGTN 语种频道官方直连（阿拉伯语/法语/俄语/西班牙语/纪录）、贵州卫视 4K、湖南卫视 4K、TV BRICS 中文，以及 16 个此前按「已停播」标签误剔、实测流畅的境外频道（ADN 40、Circle、Comedy Central Brasil、探索频道（俄罗斯）、探索科学频道（美国）、Dvojka、Future TV、Glas、Gems TV、HBO 3 (Poland)、Mediaset Extra、NTV Style、Skai 电视台、Unknown Russia HD/SD、Utsav Bharat）。
+6. **台标可达性（2026-12-31）**：`all_channels.m3u` 台标主机逐主机实测（PC 直连 curl，8s 超时），178 个主机中 58 个不可达（i.imgur.com / i.ibb.co / jiotvimages.cdn.jio.com / raw.giteeusercontent.com / play-lh.googleusercontent.com 等，大陆网络打不开导致 App 卡片无台标）；对不可达台标逐条寻源：iptv-org logos.json（频道 ID 精确匹配，Wikimedia/可达主机优先）→ api.wikimedia.org 维基页面图 → Commons 文件搜索（后两者要求命中文件名含 logo 且与频道名词汇相关，防止错配），每个新 URL 均验证 HTTP 200 + image/* 后写入；最终 165 条替换为 upload.wikimedia.org / thumb.wikimedia.org / dtil.tmsimg.com 等实测可达源，其余 1893 条无可用替代维持原样（不伪造 URL）。报告存 `mytv-toolkit/reports/logo_fix_20261231/`。
 
 ## 电台复检与筛选口径（2026-12-30）
 
