@@ -6,9 +6,7 @@ on:
     paths:
       - 'filter_epg.py'
       - 'upload_cos.py'
-      - 'cn_hkmo_tw.m3u'
-      - 'news_public.m3u'
-      - 'themed.m3u'
+      - 'all_channels.m3u'
       - 'radio.m3u'
       - '.github/workflows/update.yml'
   schedule:
@@ -42,8 +40,8 @@ jobs:
           TENCENT_SECRETID: ${{ secrets.TENCENT_SECRETID }}
           TENCENT_SECRETKEY: ${{ secrets.TENCENT_SECRETKEY }}
         run: python upload_cos.py dist/guide_wl.xml.gz
-      - name: Include subscription playlists (国内及港澳台 / 国际公营新闻 / 专题 / 电台)
-        run: cp cn_hkmo_tw.m3u news_public.m3u themed.m3u radio.m3u dist/
+      - name: Include subscription playlists (全球及国内港澳台 / 电台)
+        run: cp all_channels.m3u radio.m3u dist/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
