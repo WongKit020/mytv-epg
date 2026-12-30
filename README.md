@@ -13,7 +13,7 @@
 | 文件 | 名称 | 条数 | 说明 |
 |---|---|---|---|
 | `all_channels.m3u` | 全球及国内港澳台 | 2941 | 视频源总表：全球频道 + 国内及港澳台（含央视/卫视/地方台/央视国际/港澳台），一个源覆盖全部地区与分类，不再需要在多个订阅源之间切换 |
-| `radio.m3u` | 电台 | 41 | 纯音频电台（新闻 13 / 音乐 9 / 综合 19），实测可连（MP3/AAC/HLS），无 EPG |
+| `radio.m3u` | 电台 | 190 | 纯音频电台（新闻 13 / 音乐 49 / 粤语·华语 13 / 综合 65 / 国际 50），radio-browser 全球候选池实测筛选（MP3/AAC/HLS），台标覆盖 99/190，无 EPG |
 
 地址前缀均为 `https://wongkit020.github.io/mytv-epg/`。GitHub Pages 访问不稳时的备用 CDN 镜像（jsDelivr，随仓库同步，可能有数小时缓存延迟）：`https://cdn.jsdelivr.net/gh/WongKit020/mytv-epg@main/all_channels.m3u`、`https://cdn.jsdelivr.net/gh/WongKit020/mytv-epg@main/radio.m3u`。
 
@@ -38,6 +38,18 @@
 3. https 流按「电视 Android 6 系统根证书 + App 内置 Mozilla 公共根」双重校验证书链；
 4. 稳定性复测：全量检查中首次未通过的条目，低并发（8 线程）至少复测 3~6 轮；仅在多数轮次通过且中位首包/分片达标时保留，持续失效或明显慢的剔除（本轮复检剔除 37 条不稳定、持续失效条目，验收后另剔除 2 条持续失效条目）；原标准版中已审定译名的频道优先保留；
 5. 新补频道：CCTV+ 1、CCTV-4 中文国际（欧洲）、CGTN Global Biz、湖南政法频道、哈尔滨生活频道、QTV-2、QTV-5、NewsWorld（中国香港）；另有 5 个 CGTN 语种频道官方直连（阿拉伯语/法语/俄语/西班牙语/纪录）、贵州卫视 4K、湖南卫视 4K、TV BRICS 中文，以及 16 个此前按「已停播」标签误剔、实测流畅的境外频道（ADN 40、Circle、Comedy Central Brasil、探索频道（俄罗斯）、探索科学频道（美国）、Dvojka、Future TV、Glas、Gems TV、HBO 3 (Poland)、Mediaset Extra、NTV Style、Skai 电视台、Unknown Russia HD/SD、Utsav Bharat）。
+
+## 电台复检与筛选口径（2026-12-30）
+
+`radio.m3u` 采用与电视频道一致的「全球刮削 → 批量验证 → 多轮复测」流程重建：
+
+1. **候选池**：radio-browser 社区电台库（de1/at1/nl1/fi1 多镜像，按 39 个国家/6 种语言/21 个标签/57 个旗舰台名检索），去重后 2521 条；按华语圈全量 + 其余国家按票数/码率取样并入原 41 条，组成 747 条候选池；
+2. **批量验证**：HLS 走 Master→媒体→分片三层链路探测，Icecast/直链 mp3/aac/revma 走 HTTP 持续收流探测（6 秒 ≥40KB）；首轮 747 条中 524 条通过；
+3. **多轮复测**：通过者再独立复测 2 轮（间隔重连），仅保留三轮全部通过者（原 41 条不豁免、同池竞争，39 条通过）；
+4. **终版 190 条**：华语 120 条 + 国际 70 条（每国 ≤3、按票数/码率择优），同台多流取最佳；tvg-id 使用 radio-browser stationuuid（100% 覆盖），分组按实际类型规范化（新闻/音乐/粤语·华语/综合/国际）；
+5. **台标**：radio-browser favicon 逐一验证（HTTP 200 + 图片格式）后写入，覆盖 99/190；无可用台标的电台留空并记录于 `mytv-toolkit/reports/radio_20261230/`（不伪造 URL）。
+
+报告与脚本存档：`mytv-toolkit/reports/radio_20261230/`（candidates_raw / screen_r1 / retest_r2 / retest_r3 / retest_verdict / radio_final_selection / radio_final_check）。
 
 ## 中文 EPG 对齐
 
