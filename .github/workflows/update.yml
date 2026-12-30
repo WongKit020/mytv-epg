@@ -42,6 +42,14 @@ jobs:
         run: python upload_cos.py dist/guide_wl.xml.gz
       - name: Include subscription playlists (全球及国内港澳台 / 电台)
         run: cp all_channels.m3u radio.m3u dist/
+      - name: Mirror playlists to Tencent COS (国内加速镜像，失败不影响 Pages 发布)
+        continue-on-error: true
+        env:
+          TENCENT_SECRETID: ${{ secrets.TENCENT_SECRETID }}
+          TENCENT_SECRETKEY: ${{ secrets.TENCENT_SECRETKEY }}
+        run: |
+          python upload_cos.py dist/all_channels.m3u all_channels.m3u audio/x-mpegurl
+          python upload_cos.py dist/radio.m3u radio.m3u audio/x-mpegurl
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

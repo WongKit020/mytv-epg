@@ -3,7 +3,7 @@
 小米电视（Android 6，系统字体仅覆盖 拉丁/西里尔/希腊/CJK/假名/韩文）可用的 **世界电视节目单**。
 
 - 数据源：[`fehmi.github.io/world-epg`](https://fehmi.github.io/world-epg/guide.xml.gz)（iptv-org/epg 生成，每日更新）
-- 每天 16:45 (CST) 由 GitHub Actions 自动抓取、过滤后发布到 GitHub Pages：<https://wongkit020.github.io/mytv-epg/guide.xml.gz>
+- 每天 16:45 (CST) 由 GitHub Actions 自动抓取、过滤后同时发布到 GitHub Pages 与腾讯云 COS：<https://wongkit020.github.io/mytv-epg/guide.xml.gz> / <https://mytv-epg-1369229855.cos.ap-guangzhou.myqcloud.com/guide.xml.gz>（电视端当前用 COS 地址，国内访问稳定）
 - 过滤规则见 [`filter_epg.py`](filter_epg.py)：剔除系统字体无法显示的语种（阿拉伯语、希伯来语、泰语、印地语、泰米尔语、泰卢固语、亚美尼亚语、孟加拉语等），多语种节目保留可正常显示的版本（如英文标题）；去掉 `┊ ⋗ ♪` 等装饰符号；只保留近期与未来节目。
 
 电视端（mytv-android）：订阅源 → 添加订阅源填下面的 M3U 地址；节目单地址填上面的 Pages 节目单地址。
@@ -12,10 +12,10 @@
 
 | 文件 | 名称 | 条数 | 说明 |
 |---|---|---|---|
-| `all_channels.m3u` | 全球及国内港澳台 | 2956 | 视频源总表：全球频道 + 国内及港澳台（含央视/卫视/地方台/央视国际/港澳台），一个源覆盖全部地区与分类，不再需要在多个订阅源之间切换 |
+| `all_channels.m3u` | 全球及国内港澳台 | 2943 | 视频源总表：全球频道 + 国内及港澳台（含央视/卫视/地方台/央视国际/港澳台），一个源覆盖全部地区与分类，不再需要在多个订阅源之间切换 |
 | `radio.m3u` | 电台 | 41 | 纯音频电台（新闻 13 / 音乐 9 / 综合 19），实测可连（MP3/AAC/HLS），无 EPG |
 
-地址前缀均为 `https://wongkit020.github.io/mytv-epg/`。
+地址前缀均为 `https://wongkit020.github.io/mytv-epg/`；同时每次发布都会镜像到腾讯云 COS（国内访问更快）：`https://mytv-epg-1369229855.cos.ap-guangzhou.myqcloud.com/all_channels.m3u`、`https://mytv-epg-1369229855.cos.ap-guangzhou.myqcloud.com/radio.m3u`。两处内容完全一致（同一工作流同一次构建产物），任选其一作为订阅地址即可；镜像上传失败不会影响 Pages 发布。
 
 旧的多份列表（`cn_hkmo_tw.m3u` 115 条、`news_public.m3u` 14 条、`themed.m3u` 76 条）已并入 `all_channels.m3u` 并从本仓库移除；其内容分别对应：国内及港澳台 → 合并源的对应地区分区，国际公营新闻/专题 → 合并源「新闻」「体育」「电影」等分类下的同一批频道。
 
@@ -34,14 +34,15 @@
 `all_channels.m3u` 由 `mytv-toolkit` 工具箱全量实测生成：
 
 1. 以 iptv-org 最新 index（11136 条）全量跑播检查（Master→媒体列表→首个分片三层，HTTP 200 且拿到媒体数据）；
-2. 仅收录 **首包 ≤ 2.0s、首个分片 ≤ 2.5s** 的流；剔除已停播（closed）、成人（NSFW）条目；
+2. 仅收录 **首包 ≤ 2.0s、首个分片 ≤ 2.5s** 的流；不按频道标签承弃：已停播（closed）标记但流实测可用的条目同样收录，index 中无成人（NSFW）可用流；国内及港澳台（cn/hk/mo/tw）不再单独剔除，统一并入同一份源；
 3. https 流按「电视 Android 6 系统根证书 + App 内置 Mozilla 公共根」双重校验证书链；
-4. 剔除复测仍失败/半截的条目，保留原标准版中已审定译名的频道；
-5. 国内及港澳台新补：CCTV+ 1、CCTV-4 中文国际（欧洲）、CGTN Global Biz、湖南政法频道、哈尔滨生活频道、QTV-2、QTV-5、NewsWorld（中国香港）。
+4. 稳定性复测：全量检查中首次未通过的条目，低并发（8 线程）至少复测 3~6 轮；仅在多数轮次通过且中位首包/分片达标时保留，持续失效或明显慢的剔除（本轮复检剔除 37 条不稳定、持续失效条目）；原标准版中已审定译名的频道优先保留；
+5. 新补频道：CCTV+ 1、CCTV-4 中文国际（欧洲）、CGTN Global Biz、湖南政法频道、哈尔滨生活频道、QTV-2、QTV-5、NewsWorld（中国香港）；另有 5 个 CGTN 语种频道官方直连（阿拉伯语/法语/俄语/西班牙语/纪录）、贵州卫视 4K、湖南卫视 4K、TV BRICS 中文，以及 16 个此前按「已停播」标签误剔、实测流畅的境外频道（ADN 40、Circle、Comedy Central Brasil、探索频道（俄罗斯）、探索科学频道（美国）、Dvojka、Future TV、Glas、Gems TV、HBO 3 (Poland)、Mediaset Extra、NTV Style、Skai 电视台、Unknown Russia HD/SD、Utsav Bharat）。
 
 ## 中文 EPG 对齐
 
 - 所有视频源统一保留 iptv-org 的 `tvg-id`（如 `BBCNews.uk@HD` / `TTVNews.tw` / `CCTV1`），与本仓库过滤后的 `guide.xml.gz` 按同一 ID 对齐。合并源中境外频道 ID 未改动，国内频道沿用原 115 条的 ID 体系（CCTV1、湖南卫视 等）。
+- `channels.m3u` 是 EPG 白名单（与 `all_channels.m3u` 同步维护，只取其中的 tvg-id），工作流每次发布都会按最新白名单重滤节目单，保证新频道不漏节目单。
 - 地区由 App 端按 `tvg-id` 国家码/国内归属表推导，无需在 M3U 里重复写地区。
 - `radio.m3u` 为音频流，iptv-org / world-epg 没有对应节目单，App 内不显示 EPG 属正常。
 
