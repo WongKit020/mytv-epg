@@ -15,7 +15,7 @@
 | `all_channels.m3u` | 全球及国内港澳台 | 2943 | 视频源总表：全球频道 + 国内及港澳台（含央视/卫视/地方台/央视国际/港澳台），一个源覆盖全部地区与分类，不再需要在多个订阅源之间切换 |
 | `radio.m3u` | 电台 | 41 | 纯音频电台（新闻 13 / 音乐 9 / 综合 19），实测可连（MP3/AAC/HLS），无 EPG |
 
-地址前缀均为 `https://wongkit020.github.io/mytv-epg/`。
+地址前缀均为 `https://wongkit020.github.io/mytv-epg/`。GitHub Pages 访问不稳时的备用 CDN 镜像（jsDelivr，随仓库同步，可能有数小时缓存延迟）：`https://cdn.jsdelivr.net/gh/WongKit020/mytv-epg@main/all_channels.m3u`、`https://cdn.jsdelivr.net/gh/WongKit020/mytv-epg@main/radio.m3u`。
 
 旧的多份列表（`cn_hkmo_tw.m3u` 115 条、`news_public.m3u` 14 条、`themed.m3u` 76 条）已并入 `all_channels.m3u` 并从本仓库移除；其内容分别对应：国内及港澳台 → 合并源的对应地区分区，国际公营新闻/专题 → 合并源「新闻」「体育」「电影」等分类下的同一批频道。
 
