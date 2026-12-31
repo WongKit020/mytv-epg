@@ -42,6 +42,8 @@ jobs:
         run: python upload_cos.py dist/guide_wl.xml.gz
       - name: Include subscription playlists (全球及国内港澳台 / 电台)
         run: cp all_channels.m3u radio.m3u dist/
+      - name: Include channel logos mirror
+        run: mkdir -p dist/logos && cp logos/* dist/logos/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
